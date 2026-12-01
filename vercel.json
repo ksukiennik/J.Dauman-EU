@@ -1,0 +1,71 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/sectors/accountants-for-limited-companies-in-west-london/",
+      "destination": "/sectors/accountants-for-limited-companies/",
+      "permanent": true
+    },
+    {
+      "source": "/category/uncategorized/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/home/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/news/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/blog/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/blog/blog-blog/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/services/self-assessment/",
+      "destination": "/blog/category/self-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/register-for-vat-uk/",
+      "destination": "/how-to-register-for-vat-in-the-uk-a-step-by-step-guide-for-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/when-to-register-for-vat/",
+      "destination": "/how-to-register-for-vat-in-the-uk-a-step-by-step-guide-for-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/am-i-eligible-for-vat-registration/",
+      "destination": "/how-to-register-for-vat-in-the-uk-a-step-by-step-guide-for-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/top-tax-filing-mistakes-to-avoid/",
+      "destination": "/common-tax-return-mistakes/",
+      "permanent": true
+    },
+    {
+      "source": "/making-tax-digital-explained/",
+      "destination": "/making-tax-digital-what-it-means-for-your-business/",
+      "permanent": true
+    },
+    {
+      "source": "/mandatory-identity-verification-at-companies-house/",
+      "destination": "/companies-house-identity-verification-guide-2026/",
+      "permanent": true
+    }
+  ]
+}
