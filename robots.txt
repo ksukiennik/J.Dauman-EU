@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dauman.co/sitemap.xml
