@@ -24,6 +24,9 @@ ADDRESS = ["9 Station Parade", "Uxbridge Road", "Ealing Common", "London W5 3LD"
 MAPS = "https://www.google.com/maps/search/?api=1&query=9+Station+Parade+Uxbridge+Road+Ealing+London+W5+3LD"
 GROUP_URL = "https://jdaumangroup.com"  # audit item 10: one group address everywhere
 SCHEDULE = "/schedule-a-meeting/"
+# Staging on *.vercel.app: tell search engines not to index, so the copy does not compete with the
+# current dauman.co. Set to False when the site moves to the dauman.co domain.
+STAGING = True
 
 # directories this script owns (wiped and regenerated on each build)
 GENERATED_DIRS = ["about", "team", "services", "sectors", "locations", "blog", "contact",
@@ -698,6 +701,8 @@ def build_meta():
     # Vercel
     vercel = {"$schema": "https://openapi.vercel.sh/vercel.json", "trailingSlash": True,
               "redirects": [{"source": a, "destination": b, "permanent": True} for a, b in redirects]}
+    if STAGING:
+        vercel["headers"] = [{"source": "/(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]}]
     open(os.path.join(ROOT, "vercel.json"), "w").write(json.dumps(vercel, indent=2) + "\n")
     # Full URL map: every old dauman.co URL and where it goes on the new site
     rows = ["old_url,new_url,status"]

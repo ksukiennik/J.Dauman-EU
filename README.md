@@ -21,3 +21,4 @@ Do not edit generated HTML by hand. `eu-expansion/` is a standalone page and is 
 - Legal pages: review Privacy, Cookie and Complaints text with compliance.
 - Reviews: add more client reviews.
 - Configure 301s on the host from `_redirects`; meta-refresh fallbacks are generated too.
+- Set `STAGING = False` in `tools/build.py` and rebuild when moving to the dauman.co domain (removes the noindex header).
